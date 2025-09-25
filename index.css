@@ -1,0 +1,70 @@
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+.wellcome {
+    color: rgb(26, 104, 6);
+    font-family: "Georama", sans-serif;
+    width: 450px;
+    text-align: center;
+    margin: 100px auto;
+    display: block;
+}
+
+.pic1,
+.pic2,
+.pic3,
+.pic4,
+.pic5,
+.pic6 {
+    width: 200px;
+    height: 270px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.pics {
+    background-color: white;
+    border-radius: 10px;
+    width: max-content;   /* اندازه بگیره بر اساس عکس‌ها */
+    margin: 50px auto;    /* کل ردیف وسط‌چین */
+    display: flex;        /* عکس‌ها کنار هم */
+    justify-content: center;
+}
+
+.projects {
+    color: rgb(26, 104, 6);
+    border-radius: 20px;
+    border-style: solid;
+    border-color: rgb(26, 104, 6);
+    border-width: 2px;
+    font-size: 15px;
+    padding: 10px 20px;
+    background-color: white;
+    transition: 0.7s;
+    display: block;
+    margin: 30px auto;
+}
+
+.projects:hover {
+    color: white;
+    background-color: rgb(26, 104, 6);
+    border-color: white;
+    padding: 15px 30px;
+}
+
+.info {
+    color: rgb(26, 104, 6);
+    font-family: "Georama", sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.welcome-text {
+    transition: opacity 0.1s ease-in-out;
+    opacity: 1;
+}
+
+.fade {
+    opacity: 1;
+}
